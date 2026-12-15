@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnipMint — Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0b1120;
+      color: #e2e8f0;
+      margin: 0;
+      padding: 48px 20px;
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+      padding: 36px 40px;
+    }
+    h1 { color: #f8fafc; margin-top: 0; font-size: 28px; }
+    h2 { color: #34d399; font-size: 17px; margin-top: 28px; }
+    p, li { color: #cbd5e1; font-size: 14.5px; }
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.16);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .meta { color: #94a3b8; font-size: 13px; margin-bottom: 24px; }
+    code { background: #1e293b; padding: 2px 6px; border-radius: 5px; color: #6ee7b7; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">100% Local-First · Zero Tracking</div>
+    <h1>SnipMint Privacy Policy</h1>
+    <div class="meta">Effective Date: December 15, 2026</div>
+
+    <p>
+      <strong>SnipMint — Local Text Expander &amp; Snippets</strong> is built with a strict local-first architecture.
+      We do not operate a user account server, we do not track your browsing history, and we never collect, log, or transmit your keystrokes or snippets.
+    </p>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>All of the following data is stored exclusively inside your browser using <code>chrome.storage.local</code> and never leaves your computer:</p>
+    <ul>
+      <li>Your custom text snippets, shortcuts, folders, and preferences.</li>
+      <li>Local usage counters (total expansions and characters saved).</li>
+      <li>Your Pro license activation status.</li>
+    </ul>
+
+    <h2>2. Keystroke &amp; Password Protection</h2>
+    <ul>
+      <li>SnipMint monitors typing strictly in-memory inside the active web page only to detect your configured text shortcuts (such as <code>;sig</code> or <code>;;</code>).</li>
+      <li>SnipMint is <strong>strictly disabled</strong> on all password input fields (<code>&lt;input type="password"&gt;</code>).</li>
+      <li>No typed text, clipboard contents, or web page contents are ever recorded, stored in logs, or sent to any external server.</li>
+    </ul>
+
+    <h2>3. Optional Pro License Verification (Polar.sh)</h2>
+    <p>
+      SnipMint makes zero network requests during normal usage. The only external network request occurs when you explicitly click
+      <strong>"Unlock"</strong> in the extension popup to verify an optional Pro Lifetime license key.
+    </p>
+    <ul>
+      <li><strong>Endpoint:</strong> <code>https://api.polar.sh/v1/customer-portal/license-keys/validate</code></li>
+      <li><strong>Data Sent:</strong> Only the license key you entered and SnipMint's public organization identifier.</li>
+      <li><strong>Payment Processing:</strong> Purchases are securely handled by <a href="https://polar.sh" style="color:#34d399;">Polar.sh</a> as Merchant of Record. SnipMint never sees or stores your credit card or billing details.</li>
+    </ul>
+
+    <h2>4. Third-Party Sharing &amp; Analytics</h2>
+    <p>
+      SnipMint contains <strong>no</strong> analytics SDKs, <strong>no</strong> advertising trackers, and <strong>no</strong> third-party telemetry.
+      We do not sell, rent, or transfer user data to any third party.
+    </p>
+
+    <h2>5. Data Deletion</h2>
+    <p>
+      Because all data is stored locally in your browser, uninstalling the SnipMint Chrome extension permanently and immediately deletes all stored snippets and settings.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, please contact us via the support link listed on the SnipMint Chrome Web Store page.
+    </p>
+  </div>
+</body>
+</html>
